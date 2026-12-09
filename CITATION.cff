@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this open reference dataset or study, please use the metadata below."
+title: "Digital SAT to ACT Official 2018 Concordance Dataset and Desmos Reference"
+type: dataset
+authors:
+  - family-names: "Giron"
+    given-names: "Matthew D."
+    name-suffix: "MBA"
+version: "2026.12"
+date-released: "2026-12-09"
+url: "https://skillbyskillprep.com/concordance"
+repository-code: "https://github.com/Mattg940/digital-sat-act-concordance-and-desmos-reference"
+keywords:
+  - "digital sat"
+  - "act concordance"
+  - "desmos calculator"
+  - "college admissions"
+  - "open educational resources"
+license: CC-BY-4.0
