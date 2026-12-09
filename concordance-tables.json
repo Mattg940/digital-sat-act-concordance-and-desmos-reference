@@ -1,0 +1,724 @@
+{
+  "meta": {
+    "title": "Guide to the 2018 ACT/SAT Concordance (Tables A1 & A2)",
+    "checkedDate": "2026-11-30",
+    "sampleSize": 589753,
+    "pdfSha256": "f2ed5f051f6017c4bbb64183882c4c163a1d0eac664f0b1882aaf7960ca2e7f0",
+    "sourceUrls": [
+      "https://satsuite.collegeboard.org/media/pdf/guide-2018-act-sat-concordance.pdf",
+      "https://www.act.org/content/dam/act/unsecured/documents/ACT-SAT-Concordance-Tables.pdf"
+    ],
+    "standardErrorCompositeActPoints": 2,
+    "standardErrorTotalSatPoints": 80
+  },
+  "actToSat": [
+    {
+      "act_composite": 36,
+      "digital_sat_single_point": 1590,
+      "digital_sat_range_min": 1570,
+      "digital_sat_range_max": 1600,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/36"
+    },
+    {
+      "act_composite": 35,
+      "digital_sat_single_point": 1540,
+      "digital_sat_range_min": 1530,
+      "digital_sat_range_max": 1560,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/35"
+    },
+    {
+      "act_composite": 34,
+      "digital_sat_single_point": 1500,
+      "digital_sat_range_min": 1490,
+      "digital_sat_range_max": 1520,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/34"
+    },
+    {
+      "act_composite": 33,
+      "digital_sat_single_point": 1460,
+      "digital_sat_range_min": 1450,
+      "digital_sat_range_max": 1480,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/33"
+    },
+    {
+      "act_composite": 32,
+      "digital_sat_single_point": 1430,
+      "digital_sat_range_min": 1420,
+      "digital_sat_range_max": 1440,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/32"
+    },
+    {
+      "act_composite": 31,
+      "digital_sat_single_point": 1400,
+      "digital_sat_range_min": 1390,
+      "digital_sat_range_max": 1410,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/31"
+    },
+    {
+      "act_composite": 30,
+      "digital_sat_single_point": 1370,
+      "digital_sat_range_min": 1360,
+      "digital_sat_range_max": 1380,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/30"
+    },
+    {
+      "act_composite": 29,
+      "digital_sat_single_point": 1340,
+      "digital_sat_range_min": 1330,
+      "digital_sat_range_max": 1350,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/29"
+    },
+    {
+      "act_composite": 28,
+      "digital_sat_single_point": 1310,
+      "digital_sat_range_min": 1300,
+      "digital_sat_range_max": 1320,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/28"
+    },
+    {
+      "act_composite": 27,
+      "digital_sat_single_point": 1280,
+      "digital_sat_range_min": 1260,
+      "digital_sat_range_max": 1290,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/27"
+    },
+    {
+      "act_composite": 26,
+      "digital_sat_single_point": 1240,
+      "digital_sat_range_min": 1230,
+      "digital_sat_range_max": 1250,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/26"
+    },
+    {
+      "act_composite": 25,
+      "digital_sat_single_point": 1210,
+      "digital_sat_range_min": 1200,
+      "digital_sat_range_max": 1220,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/25"
+    },
+    {
+      "act_composite": 24,
+      "digital_sat_single_point": 1180,
+      "digital_sat_range_min": 1160,
+      "digital_sat_range_max": 1190,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/24"
+    },
+    {
+      "act_composite": 23,
+      "digital_sat_single_point": 1140,
+      "digital_sat_range_min": 1130,
+      "digital_sat_range_max": 1150,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/23"
+    },
+    {
+      "act_composite": 22,
+      "digital_sat_single_point": 1110,
+      "digital_sat_range_min": 1100,
+      "digital_sat_range_max": 1120,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/22"
+    },
+    {
+      "act_composite": 21,
+      "digital_sat_single_point": 1080,
+      "digital_sat_range_min": 1060,
+      "digital_sat_range_max": 1090,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/21"
+    },
+    {
+      "act_composite": 20,
+      "digital_sat_single_point": 1040,
+      "digital_sat_range_min": 1030,
+      "digital_sat_range_max": 1050,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/20"
+    },
+    {
+      "act_composite": 19,
+      "digital_sat_single_point": 1010,
+      "digital_sat_range_min": 990,
+      "digital_sat_range_max": 1020,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/19"
+    },
+    {
+      "act_composite": 18,
+      "digital_sat_single_point": 970,
+      "digital_sat_range_min": 960,
+      "digital_sat_range_max": 980,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/18"
+    },
+    {
+      "act_composite": 17,
+      "digital_sat_single_point": 930,
+      "digital_sat_range_min": 920,
+      "digital_sat_range_max": 950,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/17"
+    },
+    {
+      "act_composite": 16,
+      "digital_sat_single_point": 890,
+      "digital_sat_range_min": 880,
+      "digital_sat_range_max": 910,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/16"
+    },
+    {
+      "act_composite": 15,
+      "digital_sat_single_point": 850,
+      "digital_sat_range_min": 830,
+      "digital_sat_range_max": 870,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/15"
+    },
+    {
+      "act_composite": 14,
+      "digital_sat_single_point": 800,
+      "digital_sat_range_min": 780,
+      "digital_sat_range_max": 820,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/14"
+    },
+    {
+      "act_composite": 13,
+      "digital_sat_single_point": 760,
+      "digital_sat_range_min": 730,
+      "digital_sat_range_max": 770,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/13"
+    },
+    {
+      "act_composite": 12,
+      "digital_sat_single_point": 710,
+      "digital_sat_range_min": 690,
+      "digital_sat_range_max": 720,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/12"
+    },
+    {
+      "act_composite": 11,
+      "digital_sat_single_point": 670,
+      "digital_sat_range_min": 650,
+      "digital_sat_range_max": 680,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/11"
+    },
+    {
+      "act_composite": 10,
+      "digital_sat_single_point": 630,
+      "digital_sat_range_min": 620,
+      "digital_sat_range_max": 640,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/10"
+    },
+    {
+      "act_composite": 9,
+      "digital_sat_single_point": 590,
+      "digital_sat_range_min": 590,
+      "digital_sat_range_max": 610,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/act/9"
+    }
+  ],
+  "satToAct": [
+    {
+      "digital_sat_score": 1600,
+      "act_composite": 36,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1600"
+    },
+    {
+      "digital_sat_score": 1590,
+      "act_composite": 36,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1590"
+    },
+    {
+      "digital_sat_score": 1580,
+      "act_composite": 36,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1580"
+    },
+    {
+      "digital_sat_score": 1570,
+      "act_composite": 36,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1570"
+    },
+    {
+      "digital_sat_score": 1560,
+      "act_composite": 35,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1560"
+    },
+    {
+      "digital_sat_score": 1550,
+      "act_composite": 35,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1550"
+    },
+    {
+      "digital_sat_score": 1540,
+      "act_composite": 35,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1540"
+    },
+    {
+      "digital_sat_score": 1530,
+      "act_composite": 35,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1530"
+    },
+    {
+      "digital_sat_score": 1520,
+      "act_composite": 34,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1520"
+    },
+    {
+      "digital_sat_score": 1510,
+      "act_composite": 34,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1510"
+    },
+    {
+      "digital_sat_score": 1500,
+      "act_composite": 34,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1500"
+    },
+    {
+      "digital_sat_score": 1490,
+      "act_composite": 34,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1490"
+    },
+    {
+      "digital_sat_score": 1480,
+      "act_composite": 33,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1480"
+    },
+    {
+      "digital_sat_score": 1470,
+      "act_composite": 33,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1470"
+    },
+    {
+      "digital_sat_score": 1460,
+      "act_composite": 33,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1460"
+    },
+    {
+      "digital_sat_score": 1450,
+      "act_composite": 33,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1450"
+    },
+    {
+      "digital_sat_score": 1440,
+      "act_composite": 32,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1440"
+    },
+    {
+      "digital_sat_score": 1430,
+      "act_composite": 32,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1430"
+    },
+    {
+      "digital_sat_score": 1420,
+      "act_composite": 32,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1420"
+    },
+    {
+      "digital_sat_score": 1410,
+      "act_composite": 31,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1410"
+    },
+    {
+      "digital_sat_score": 1400,
+      "act_composite": 31,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1400"
+    },
+    {
+      "digital_sat_score": 1390,
+      "act_composite": 31,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1390"
+    },
+    {
+      "digital_sat_score": 1380,
+      "act_composite": 30,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1380"
+    },
+    {
+      "digital_sat_score": 1370,
+      "act_composite": 30,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1370"
+    },
+    {
+      "digital_sat_score": 1360,
+      "act_composite": 30,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1360"
+    },
+    {
+      "digital_sat_score": 1350,
+      "act_composite": 29,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1350"
+    },
+    {
+      "digital_sat_score": 1340,
+      "act_composite": 29,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1340"
+    },
+    {
+      "digital_sat_score": 1330,
+      "act_composite": 29,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1330"
+    },
+    {
+      "digital_sat_score": 1320,
+      "act_composite": 28,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1320"
+    },
+    {
+      "digital_sat_score": 1310,
+      "act_composite": 28,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1310"
+    },
+    {
+      "digital_sat_score": 1300,
+      "act_composite": 28,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1300"
+    },
+    {
+      "digital_sat_score": 1290,
+      "act_composite": 27,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1290"
+    },
+    {
+      "digital_sat_score": 1280,
+      "act_composite": 27,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1280"
+    },
+    {
+      "digital_sat_score": 1270,
+      "act_composite": 27,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1270"
+    },
+    {
+      "digital_sat_score": 1260,
+      "act_composite": 27,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1260"
+    },
+    {
+      "digital_sat_score": 1250,
+      "act_composite": 26,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1250"
+    },
+    {
+      "digital_sat_score": 1240,
+      "act_composite": 26,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1240"
+    },
+    {
+      "digital_sat_score": 1230,
+      "act_composite": 26,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1230"
+    },
+    {
+      "digital_sat_score": 1220,
+      "act_composite": 25,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1220"
+    },
+    {
+      "digital_sat_score": 1210,
+      "act_composite": 25,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1210"
+    },
+    {
+      "digital_sat_score": 1200,
+      "act_composite": 25,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1200"
+    },
+    {
+      "digital_sat_score": 1190,
+      "act_composite": 24,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1190"
+    },
+    {
+      "digital_sat_score": 1180,
+      "act_composite": 24,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1180"
+    },
+    {
+      "digital_sat_score": 1170,
+      "act_composite": 24,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1170"
+    },
+    {
+      "digital_sat_score": 1160,
+      "act_composite": 24,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1160"
+    },
+    {
+      "digital_sat_score": 1150,
+      "act_composite": 23,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1150"
+    },
+    {
+      "digital_sat_score": 1140,
+      "act_composite": 23,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1140"
+    },
+    {
+      "digital_sat_score": 1130,
+      "act_composite": 23,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1130"
+    },
+    {
+      "digital_sat_score": 1120,
+      "act_composite": 22,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1120"
+    },
+    {
+      "digital_sat_score": 1110,
+      "act_composite": 22,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1110"
+    },
+    {
+      "digital_sat_score": 1100,
+      "act_composite": 22,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1100"
+    },
+    {
+      "digital_sat_score": 1090,
+      "act_composite": 21,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1090"
+    },
+    {
+      "digital_sat_score": 1080,
+      "act_composite": 21,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1080"
+    },
+    {
+      "digital_sat_score": 1070,
+      "act_composite": 21,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1070"
+    },
+    {
+      "digital_sat_score": 1060,
+      "act_composite": 21,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1060"
+    },
+    {
+      "digital_sat_score": 1050,
+      "act_composite": 20,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1050"
+    },
+    {
+      "digital_sat_score": 1040,
+      "act_composite": 20,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1040"
+    },
+    {
+      "digital_sat_score": 1030,
+      "act_composite": 20,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1030"
+    },
+    {
+      "digital_sat_score": 1020,
+      "act_composite": 19,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1020"
+    },
+    {
+      "digital_sat_score": 1010,
+      "act_composite": 19,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1010"
+    },
+    {
+      "digital_sat_score": 1000,
+      "act_composite": 19,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/1000"
+    },
+    {
+      "digital_sat_score": 990,
+      "act_composite": 19,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/990"
+    },
+    {
+      "digital_sat_score": 980,
+      "act_composite": 18,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/980"
+    },
+    {
+      "digital_sat_score": 970,
+      "act_composite": 18,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/970"
+    },
+    {
+      "digital_sat_score": 960,
+      "act_composite": 18,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/960"
+    },
+    {
+      "digital_sat_score": 950,
+      "act_composite": 17,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/950"
+    },
+    {
+      "digital_sat_score": 940,
+      "act_composite": 17,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/940"
+    },
+    {
+      "digital_sat_score": 930,
+      "act_composite": 17,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/930"
+    },
+    {
+      "digital_sat_score": 920,
+      "act_composite": 17,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/920"
+    },
+    {
+      "digital_sat_score": 910,
+      "act_composite": 16,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/910"
+    },
+    {
+      "digital_sat_score": 900,
+      "act_composite": 16,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/900"
+    },
+    {
+      "digital_sat_score": 890,
+      "act_composite": 16,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/890"
+    },
+    {
+      "digital_sat_score": 880,
+      "act_composite": 16,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/880"
+    },
+    {
+      "digital_sat_score": 870,
+      "act_composite": 15,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/870"
+    },
+    {
+      "digital_sat_score": 860,
+      "act_composite": 15,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/860"
+    },
+    {
+      "digital_sat_score": 850,
+      "act_composite": 15,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/850"
+    },
+    {
+      "digital_sat_score": 840,
+      "act_composite": 15,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/840"
+    },
+    {
+      "digital_sat_score": 830,
+      "act_composite": 15,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/830"
+    },
+    {
+      "digital_sat_score": 820,
+      "act_composite": 14,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/820"
+    },
+    {
+      "digital_sat_score": 810,
+      "act_composite": 14,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/810"
+    },
+    {
+      "digital_sat_score": 800,
+      "act_composite": 14,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/800"
+    },
+    {
+      "digital_sat_score": 790,
+      "act_composite": 14,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/790"
+    },
+    {
+      "digital_sat_score": 780,
+      "act_composite": 14,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/780"
+    },
+    {
+      "digital_sat_score": 770,
+      "act_composite": 13,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/770"
+    },
+    {
+      "digital_sat_score": 760,
+      "act_composite": 13,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/760"
+    },
+    {
+      "digital_sat_score": 750,
+      "act_composite": 13,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/750"
+    },
+    {
+      "digital_sat_score": 740,
+      "act_composite": 13,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/740"
+    },
+    {
+      "digital_sat_score": 730,
+      "act_composite": 13,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/730"
+    },
+    {
+      "digital_sat_score": 720,
+      "act_composite": 12,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/720"
+    },
+    {
+      "digital_sat_score": 710,
+      "act_composite": 12,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/710"
+    },
+    {
+      "digital_sat_score": 700,
+      "act_composite": 12,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/700"
+    },
+    {
+      "digital_sat_score": 690,
+      "act_composite": 12,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/690"
+    },
+    {
+      "digital_sat_score": 680,
+      "act_composite": 11,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/680"
+    },
+    {
+      "digital_sat_score": 670,
+      "act_composite": 11,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/670"
+    },
+    {
+      "digital_sat_score": 660,
+      "act_composite": 11,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/660"
+    },
+    {
+      "digital_sat_score": 650,
+      "act_composite": 11,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/650"
+    },
+    {
+      "digital_sat_score": 640,
+      "act_composite": 10,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/640"
+    },
+    {
+      "digital_sat_score": 630,
+      "act_composite": 10,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/630"
+    },
+    {
+      "digital_sat_score": 620,
+      "act_composite": 10,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/620"
+    },
+    {
+      "digital_sat_score": 610,
+      "act_composite": 9,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/610"
+    },
+    {
+      "digital_sat_score": 600,
+      "act_composite": 9,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/600"
+    },
+    {
+      "digital_sat_score": 590,
+      "act_composite": 9,
+      "interactive_lookup": "https://skillbyskillprep.com/concordance/score/590"
+    }
+  ]
+}
