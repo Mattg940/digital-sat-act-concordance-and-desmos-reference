@@ -1,5 +1,7 @@
 # Digital SAT & ACT Concordance Tables + Desmos Calculator Reference
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025911.svg)](https://doi.org/10.5281/zenodo.25025911) [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Open%20Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gironagencycom/digital-sat-to-act-concordance-tables-2018-2026)
+
 Open CSV & JSON concordance dataset based on the joint 2018 ACT/College Board concordance study (`N = 589,753`), paired with a quick-reference sheet for built-in Desmos graphing calculator techniques.
 
 - **Interactive Score Concordance Converter:** [skillbyskillprep.com/concordance](https://skillbyskillprep.com/concordance)
@@ -17,3 +19,7 @@ Open CSV & JSON concordance dataset based on the joint 2018 ACT/College Board co
 Released under **CC BY 4.0**. Interactive lookup tools maintained by [Skill by Skill Prep](https://skillbyskillprep.com/).
 
 *Independent open educational reference; not affiliated with or endorsed by College Board or ACT, Inc.*
+
+## Permanent Archival Mirrors
+- **CERN Zenodo DOI:** [https://doi.org/10.5281/zenodo.25025911](https://doi.org/10.5281/zenodo.25025911) ([Zenodo Record 25025911](https://zenodo.org/records/25025911))
+- **Kaggle Open Dataset:** [https://www.kaggle.com/datasets/gironagencycom/digital-sat-to-act-concordance-tables-2018-2026](https://www.kaggle.com/datasets/gironagencycom/digital-sat-to-act-concordance-tables-2018-2026)
